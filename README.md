@@ -16,7 +16,8 @@ This is the index. Every repo listed here is public on its own.
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/icons/shield-dark.svg"><img src="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/icons/shield-light.svg" alt="" width="22" height="22" align="top"></picture> Sub-hubs
 
 > ### [**VCC**](https://github.com/indicaindependent/vcc) . releases
-> Our release group: real tools signed the way the old scene did, with a tag, a catalog number and an NFO.
+> Vibe coding is the new release scene. Real tools, each with a tag, a catalog number and an NFO, plus the kit
+> to ship your own under your own brand.
 > VCC-001 vcc-x402, VCC-002 Lanewire, and The VCC Standard.
 
 > ### [**VPDLNY tools**](vpdlny/README.md) . the mission work
