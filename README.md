@@ -34,12 +34,16 @@ This is the index. Every repo listed here is public on its own.
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/icons/ka-tet-dark.svg"><img src="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/icons/ka-tet-light.svg" alt="" width="22" height="22" align="top"></picture> Agent architecture: the ka-tet
 
-Four agent seats and one human, bound to a single task.
+Seven agent seats and one human, bound to a single task.
 
 - **[ka-tet](https://github.com/indicaindependent/ka-tet)**: the architecture itself, and how the seats bind.
 - **[The Gunslinger](https://github.com/indicaindependent/gunslinger-multi-agent-orchestrator)**: the multi-agent orchestrator.
 - **[The Second Gunslinger](https://github.com/indicaindependent/second-gunslinger-multi-agent-orchestrator)**: the human-facing orchestrator, a 24-chamber cylinder.
+- **[The Dinh](https://github.com/indicaindependent/the-dinh)**: the seat beneath the Master. Quantitative analysis.
 - **[The Archivist](https://github.com/indicaindependent/the-archivist)**: the companion seat. One hand writes, the other checks.
+- **[The Balladeer](https://github.com/indicaindependent/the-balladeer)**: the production orchestrator. Prompts, music, video and story.
+- **[The Cartographer](https://github.com/indicaindependent/the-cartographer)**: the war-and-peace seat. Quantitative conflict analysis.
+- **[The Assayer](https://github.com/indicaindependent/the-assayer)**: the cost orchestrator. Measures what the work really costs, then cuts the waste.
 - **[Genesis](https://github.com/indicaindependent/the-gun-skillset-router)**: the original 24-chamber routing architecture.
 
 ---
@@ -78,6 +82,7 @@ Absolute zero, absolute discipline. The discipline is published; the calibration
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/icons/bolt-dark.svg"><img src="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/icons/bolt-light.svg" alt="" width="22" height="22" align="top"></picture> Also built
 
+- **[pin0](https://github.com/indicaindependent/pin0)**: a private, local AI assistant with six expert chambers and a safety hand, for your own Linux box and one NVIDIA GPU.
 - **[dreamreels](https://github.com/indicaindependent/dreamreels)**: a forkable 10-foot home media player for Linux.
 - **[bizher](https://github.com/indicaindependent/bizher)**: free NY LLC formation for women entrepreneurs.
 
