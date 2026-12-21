@@ -18,7 +18,7 @@ This is the index. Every repo listed here is public on its own.
 > ### [**VCC**](https://github.com/indicaindependent/vcc) . releases
 > Vibe coding is the new release scene. Real tools, each with a tag, a catalog number and an NFO, plus the kit
 > to ship your own under your own brand.
-> VCC-001 vcc-x402, VCC-002 Lanewire, VCC-003 VCC Badges, and The VCC Standard.
+> VCC-001 vcc-x402, VCC-002 Lanewire, VCC-003 VCC Badges, VCC-004 Pin 0, and The VCC Standard.
 
 > ### [**VPDLNY tools**](vpdlny/README.md) . the mission work
 > The Vulnerable Defense League of NY: free OSINT and defence tools for people who get left out.
